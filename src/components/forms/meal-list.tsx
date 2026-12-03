@@ -163,7 +163,7 @@ export function MealList({
                         disabled={i === 0 || busy !== null}
                         onClick={() => move(i, -1)}
                       >
-                        <ArrowUp size={15} className="text-red-500" />
+                        <ArrowUp size={15} className="size-6 text-red-500" />
                       </button>
                       <button
                         className={`${btnGhost} size-9 px-0`}
@@ -171,7 +171,7 @@ export function MealList({
                         disabled={i === meals.length - 1 || busy !== null}
                         onClick={() => move(i, 1)}
                       >
-                        <ArrowDown size={15} className="text-blue-500" />
+                        <ArrowDown size={15} className="size-6 text-blue-500" />
                       </button>
                     </>
                   )}
@@ -180,7 +180,7 @@ export function MealList({
                     href={`/admin/meals/${m.id}`}
                     aria-label={`Edit ${m.name}`}
                   >
-                    <Pencil size={15} className="text-orange-500" />
+                    <Pencil size={15} className="size-6 text-orange-500" />
                   </Link>
                   {m.archived ? (
                     <button
@@ -196,7 +196,7 @@ export function MealList({
                         )
                       }
                     >
-                      <ArchiveRestore size={15} className="text-green-700" />
+                      <ArchiveRestore size={15} className="size-6 text-green-700" />
                     </button>
                   ) : (
                     <button
@@ -212,7 +212,7 @@ export function MealList({
                           run(m.id, () => api(`/api/admin/meals/${m.id}`, { method: "DELETE" }));
                       }}
                     >
-                      <Archive size={15} className="text-green-500" />
+                      <Archive size={15} className="size-6 text-green-500" />
                     </button>
                   )}
                 </div>
